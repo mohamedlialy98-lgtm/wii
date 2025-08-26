@@ -1,0 +1,3188 @@
+41.236.94.127 Truist New
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+149.154.161.205 CenturyLink
+ TelegramBot (like TwitterBot) United Kingdom
+ Telegram Messenger San Francisco Network
+ Europe/London
+105.37.35.218 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4.1 Mobile/21E236 Safari/604.1 Egypt
+ The Egyptian Company for Mobile Services
+ Africa/Cairo
+41.236.94.127 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+67.234.184.112 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Chicago
+76.4.13.209 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/Chicago
+67.6.224.42 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Brightspeed
+ America/Chicago
+2605:59c8:76f:f510:ac3e:6314:7b5d:d6a9 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ SpaceX Starlink
+ America/Los_Angeles
+75.170.78.155 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+173.216.186.137 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 LikeWise/95.6.5603.52 United States
+ Suddenlink Communications
+ America/Chicago
+75.170.78.155 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+75.170.78.155 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+174.31.86.186 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+67.0.218.222 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Denver
+67.145.146.63 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+184.97.35.134 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/Chicago
+184.97.35.134 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/Chicago
+184.97.35.134 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/Chicago
+71.50.199.164 CenturyLink
+ Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+184.97.35.134 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/Chicago
+75.166.57.8 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+71.219.100.52 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/New_York
+71.219.134.199 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+184.103.179.144 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink
+ America/Phoenix
+67.4.24.36 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Norton/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Chicago
+67.145.146.63 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+67.145.146.63 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+98.185.71.4 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Cox Communications Inc.
+ America/Phoenix
+74.119.241.32 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Ritter Communications
+ America/Chicago
+2600:387:15:a12::7 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ AT&T Services, Inc.
+ America/Detroit
+2601:985:4382:9ad0:86a:f3aa:4c9f:bf8f CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+74.119.241.32 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Ritter Communications
+ America/Chicago
+74.119.241.32 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Ritter Communications
+ America/Chicago
+67.235.150.88 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/New_York
+71.219.112.123 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/New_York
+97.114.165.88 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink
+ America/Chicago
+172.58.109.252 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ T-Mobile USA, Inc.
+ America/Chicago
+75.165.59.15 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Brightspeed
+ America/New_York
+67.146.186.171 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+184.97.232.76 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink
+ America/Chicago
+75.161.159.152 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+75.165.48.30 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+97.121.148.255 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ CenturyLink
+ America/Denver
+50.233.28.198 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+71.210.39.83 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Brightspeed
+ America/New_York
+67.2.167.13 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1 United States
+ CenturyLink Communications, LLC
+ America/Denver
+2601:6c4:200:aef0:b7:6806:7c6f:3be CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+184.100.22.30 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink
+ America/Chicago
+71.219.38.87 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Norton/131.0.0.0 United States
+ Brightspeed
+ America/New_York
+184.100.22.30 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink
+ America/Chicago
+184.100.22.30 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink
+ America/Chicago
+63.228.86.44 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink
+ America/Denver
+107.123.17.117 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+67.7.46.84 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Indiana/Indianapolis
+71.209.79.64 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/New_York
+67.7.46.84 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Indiana/Indianapolis
+67.7.46.84 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Indiana/Indianapolis
+67.7.46.84 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Indiana/Indianapolis
+67.7.46.84 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/Indiana/Indianapolis
+41.236.86.196 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+65.131.229.225 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+174.22.108.146 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Chicago
+71.213.40.40 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+76.4.31.77 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+67.5.7.186 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+174.22.226.220 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Phoenix
+67.6.179.116 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+98.125.90.198 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+67.6.179.116 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+67.6.179.116 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+69.92.181.180 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ CABLE ONE, INC.
+ America/Los_Angeles
+71.51.99.227 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Brightspeed
+ America/Chicago
+71.217.180.234 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/New_York
+97.122.93.240 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink
+ America/Denver
+71.210.187.176 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Brightspeed
+ America/New_York
+2600:1004:a032:ad37:893f:864d:aed:b64 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+65.102.189.3 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15 United States
+ CenturyLink
+ America/Los_Angeles
+71.48.36.58 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+2600:1006:b036:75a4:d20:be4d:2a0a:a711 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.219.134.199 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+71.219.134.199 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Brightspeed
+ America/New_York
+71.213.2.28 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/New_York
+97.121.172.2 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Denver
+67.235.255.93 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/New_York
+184.157.241.227 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+75.161.128.169 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ CenturyLink Communications, LLC
+ America/Denver
+184.97.53.110 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink
+ America/Chicago
+71.54.169.34 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Safari/605.1.15 United States
+ CenturyLink Communications, LLC
+ America/New_York
+2600:387:f:6d17::b CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+72.208.103.175 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Cox Communications Inc.
+ America/Phoenix
+67.0.230.211 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 EdgA/133.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+71.221.200.63 CenturyLink
+ Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0 United States
+ Brightspeed
+ America/Chicago
+2600:1014:b08e:d6bf:692b:cbb6:94f7:3b3f CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Chicago
+71.54.169.34 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) EdisonMail/1.24.30 Chrome/120.0.6099.291 Electron/28.2.4 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/New_York
+67.1.150.228 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ CenturyLink Communications, LLC
+ America/Phoenix
+2603:6010:8401:158a:6cc3:5a70:e294:97c CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Charter Communications Inc
+ America/New_York
+97.118.62.112 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Denver
+67.145.62.165 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ Brightspeed
+ America/Chicago
+2600:100f:b02d:4906:0:2:bcf4:5101 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Los_Angeles
+75.167.183.233 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Phoenix
+71.220.17.56 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Chicago
+71.34.212.115 CenturyLink
+ Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.140 United States
+ CenturyLink
+ America/Chicago
+2607:fb91:c4f:808c:81aa:6e97:2b35:146e CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ T-Mobile USA, Inc.
+ America/New_York
+98.96.20.8 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Tachus Infrastructure LLC
+ America/Chicago
+2603:6010:7f45:1500:d8b2:917:8dd0:aa74 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Charter Communications Inc
+ America/New_York
+71.218.106.12 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+67.3.15.230 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Chicago
+71.218.106.12 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ CenturyLink Communications, LLC
+ America/Denver
+2600:1011:a18f:b5ff:a518:48e2:288:beb3 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Phoenix
+67.0.213.253 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Denver
+2600:387:15:3816::a CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+71.217.175.150 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+2600:387:15:3816::a CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+63.231.144.167 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Chicago
+71.32.92.168 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Indiana/Knox
+65.129.100.28 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Boise
+65.129.100.28 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Boise
+65.129.100.28 CenturyLink
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Boise
+97.117.78.16 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Denver
+97.117.78.16 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Denver
+97.117.78.16 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Denver
+67.212.203.83 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Simply Bits, LLC
+ America/Phoenix
+67.5.22.130 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+71.213.63.246 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+71.213.63.246 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+71.213.63.246 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+71.213.63.246 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+71.213.63.246 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Brightspeed
+ America/New_York
+71.32.92.168 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Indiana/Knox
+2605:59c0:190:1e10:453a:b06f:9911:cae8 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ SpaceX Starlink
+ America/New_York
+71.32.92.168 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Indiana/Knox
+71.32.92.168 CenturyLink
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ CenturyLink
+ America/Indiana/Knox
+2600:387:f:a18::1 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+71.222.10.228 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ CenturyLink Communications, LLC
+ America/Los_Angeles
+184.103.56.199 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Safari/605.1.15 United States
+ CenturyLink
+ America/Phoenix
+2605:59c0:304d:c510:7d21:625f:94c8:a5be CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ SpaceX Starlink
+ America/Denver
+184.103.56.199 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Safari/605.1.15 United States
+ CenturyLink
+ America/Phoenix
+71.208.45.104 CenturyLink
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ CenturyLink Communications, LLC
+ America/New_York
+184.103.56.199 CenturyLink
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.2 Safari/605.1.15 United States
+ CenturyLink
+ America/Phoenix
+41.236.86.196
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.236.86.196
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.36.251.200
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.36.251.200 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+81.21.154.102 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Rapid Fiber Internet, LLC
+ America/New_York
+50.96.242.250 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+41.36.251.200 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+2001:5b0:b422:c880:6f18:2594:5c72:54e Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Hughes Network Systems, LLC
+ America/New_York
+67.214.13.175 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36 Edg/119.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.187.150.148 Windstream
+ Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:387:f:6311::6 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+40.133.160.200 Windstream
+ Mozilla/5.0 (Linux; Android 9; KFONWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/132.3.1 like Chrome/132.0.6834.209 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.50.253 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.118.142 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.119.52 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.164.151 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Windstream Communications LLC
+ America/Chicago
+75.90.180.3 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+2600:100b:b13b:e1e1:9c73:c099:fce7:da7b Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Verizon Business
+ America/Chicago
+75.90.235.139 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 AVG/131.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2603:8081:8203:144d:744b:eef7:26cd:801f Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Charter Communications Inc
+ America/Chicago
+67.224.34.34 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+174.130.252.74 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.116.74 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.116.4 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.25.90 Windstream
+ Mozilla/5.0 (Linux; Android 5.1.1; KFGIWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/108.16.2 like Chrome/108.0.5359.220 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+98.16.116.100 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.169.190 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.189.186.85 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+173.189.186.85 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+98.18.237.159 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.16.123 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.88.87.30 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.88.87.30 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.112.209 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.128.42 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+69.46.210.47 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.133.70 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+174.131.71.65 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.191.183.206 Windstream
+ Mozilla/5.0 (Linux; Android 9; KFKAWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/132.3.1 like Chrome/132.0.6834.209 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.48.67 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.114.245 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.22.109.25 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.95.143 Windstream
+ Mozilla/5.0 (Linux; Android 9; KFMAWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/132.3.1 like Chrome/132.0.6834.209 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.114.199 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+71.75.197.137 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ Charter Communications
+ America/New_York
+166.181.80.181 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ United States Cellular Telephone Company
+ America/Chicago
+67.140.128.232 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+217.180.201.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Metronet
+ America/New_York
+173.189.32.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+107.115.17.2 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1 
+ 
+ 
+50.96.37.115 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.37.115 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.22.50.227 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.113.17 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+32.143.168.182 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ AT&T Services, Inc.
+ America/New_York
+2600:6c5a:5e40:1d:6884:f680:b1a0:2a0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Charter Communications LLC
+ America/New_York
+173.190.43.221 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.190.43.221 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:100d:b07e:ed8d:74bd:c1d7:5b23:f52b Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Verizon Business
+ America/Chicago
+75.117.20.201 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.20.35.190 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.20.201 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.251.202 Windstream
+ Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.140 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.20.201 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.71.154 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.134.229 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.191.35.254 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+173.191.35.254 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+2603:7080:e948:7e00:f4e0:ad6d:406d:9f Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Charter Communications Inc
+ America/New_York
+75.90.163.157 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+173.191.35.254 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+75.117.20.201 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+168.30.176.115 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Board of Regents of the University System of Georgia
+ America/New_York
+75.90.65.127 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.65.127 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.233.127 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.40.240 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+142.56.39.72 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Allo Communications LLC
+ America/Chicago
+67.214.9.42 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.148.152 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.40.240 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b18b:a44e:9831:e97d:dd02:b572 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/Chicago
+75.88.149.117 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.160.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b18b:a44e:9831:e97d:dd02:b572 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/Chicago
+75.90.233.127 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+174.131.236.148 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+40.131.108.42 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+40.142.170.13 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+2601:6c1:702:8b70:4063:7ba0:4d58:b4a4 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+162.40.33.227 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Windstream Communications LLC
+ America/Chicago
+75.88.154.6 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+24.116.56.3 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ CABLE ONE, INC.
+ America/Chicago
+98.23.237.90 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.213.104 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.186.202.29 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.10 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.67.79 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1006:b331:6c61:907e:fc38:c67a:b813 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+75.88.48.117 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+151.213.138.200 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.86.101 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+209.253.171.26 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ PaeTec Communications
+ America/Chicago
+69.40.118.87 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.186.201.235 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.118.87 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+139.55.32.7 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+75.89.34.141 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications Inc
+ America/Chicago
+75.89.34.141 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications Inc
+ America/Chicago
+75.117.127.192 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.141.84.73 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+174.130.185.56 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.186.201.235 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+166.102.143.207 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.186.234.69 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.66.224.6 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+98.17.42.113 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.42.113 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.23.75.71 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Kentucky/Louisville
+173.186.234.69 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.42.113 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.216.42 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.167.76 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+156.210.153.1 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 Egypt
+ TE Data
+ Africa/Cairo
+151.213.205.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+151.213.205.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+174.131.117.112 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+98.21.202.113 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb90:350c:d32d:3d34:8c04:7c1e:5b56 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Safari/605.1.15 United States
+ T-Mobile USA, Inc.
+ America/Denver
+174.130.193.223 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+174.131.117.112 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+40.131.130.57 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.20.88.121 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.22.238 Windstream
+ Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.176.183 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.176.183 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.222.26 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.186.165.77 Windstream
+ Mozilla/5.0 (iPad; CPU OS 10_3_3 like Mac OS X) AppleWebKit/603.3.8 (KHTML, like Gecko) Version/10.0 Mobile/14G60 Safari/602.1 United States
+ Windstream Communications LLC
+ America/New_York
+40.131.177.20 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+98.21.83.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.113.17 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.21.83.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.5.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications Inc
+ America/New_York
+24.51.132.185 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Zito Media
+ America/New_York
+71.28.145.120 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.5.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications Inc
+ America/New_York
+98.21.44.192 Windstream
+ Mozilla/5.0 (Linux; Android 7.1.1; SAMSUNG SM-T560NU) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/21.0 Chrome/110.0.5481.154 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.62.14 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+71.29.198.124 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.185.18.175 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.25.90 Windstream
+ Mozilla/5.0 (Linux; Android 5.1.1; KFGIWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/108.16.2 like Chrome/108.0.5359.220 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+40.133.168.219 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.226.139 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.190.143.15 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+38.81.82.83 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Blue Ridge Mountain Electric Membership Corporation - BRM EMC
+ America/New_York
+67.140.119.52 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb90:df8e:4454:ad2:f757:4e30:5786 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ T-Mobile USA, Inc.
+ America/New_York
+98.21.34.34 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.224.25.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.66.129.34 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+40.142.189.248 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.90.214 Windstream
+ Mozilla/5.0 (iPad; CPU OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.48.170 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1016:b07b:3105:c8d1:d954:f2b2:4924 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.6943.137 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+67.140.138.30 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+139.55.58.14 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.159.177 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/133.0.6943.120 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+35.145.128.156 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Charter Communications
+ America/New_York
+40.142.189.248 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.209.78 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+40.142.189.248 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb90:df00:3c8:3492:8c8f:d6b5:f76 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ T-Mobile USA, Inc.
+ America/New_York
+104.255.82.252 Windstream
+ Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0 United States
+ Monticello - Wayne County Telecommunication Board
+ America/Kentucky/Monticello
+50.96.227.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.131.219 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1006:b191:8405:b84e:2715:3813:c201 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+2600:1006:b191:8405:b84e:2715:3813:c201 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+98.22.187.129 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2607:fb90:2c80:1004:5bc:d201:9e3:41a3 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ T-Mobile USA, Inc.
+ America/Kentucky/Louisville
+71.30.49.6 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+173.184.103.142 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+173.184.103.142 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+2604:2d80:9787:2900:119b:c23:75ff:9f17 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Mediacom Communications Corp
+ America/New_York
+173.187.69.149 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+173.184.103.142 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+173.184.103.142 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.123.76 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+50.96.234.229 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+151.213.84.236 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.17.209.219 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.176.2 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.10 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.40.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.40.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.22.40.31 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+2601:704:100:4e10:2414:c37:620d:7cfd Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+72.16.9.228 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.116.74 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.131.219 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.131.219 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.131.219 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+40.138.164.235 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+181.41.59.181 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Aruba
+ SERVICIO DI TELECOMUNICACION DI ARUBA (SETAR) N.V.
+ America/Aruba
+98.21.83.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.115.57 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0 United States
+ Windstream Communications LLC
+ America/New_York
+24.121.179.125 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Suddenlink Communications
+ America/Phoenix
+98.16.87.104 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Denver
+24.121.179.125 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Suddenlink Communications
+ America/Phoenix
+69.40.118.87 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.69.43 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1700:f4a0:b910:1477:ad2:94b9:797 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+40.142.183.86 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+45.62.254.115 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Central Florida Electric Cooperative, Inc.
+ America/New_York
+2600:1005:b0a2:2d56:d9a3:37fa:74e1:5e2 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Verizon Business
+ America/New_York
+162.39.191.48 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+98.22.26.13 Windstream
+ Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.18.237.159 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.163.157 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+67.224.5.176 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+67.140.92.95 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.40.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2601:704:500:acd0:8cac:2b32:af7a:8585 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/135.2  Mobile/15E148 Safari/605.1.15 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+71.28.45.20 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications Inc
+ America/New_York
+67.141.75.227 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0 United States
+ Windstream Communications LLC
+ America/Chicago
+72.172.17.0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+98.18.186.85 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+72.16.58.31 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.33 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.84.122 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:100c:b2a3:3b59:0:1f:9a58:df01 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Chicago
+199.59.112.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+166.149.144.86 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Verizon Business
+ America/New_York
+151.213.80.137 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+139.55.235.75 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2601:704:100:4e10:d9f3:7abc:7465:c390 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+98.22.27.241 Windstream
+ Mozilla/5.0 (Linux; Android 5.1.1; KFSUWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/108.16.2 like Chrome/108.0.5359.220 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.40.234 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.22.27.241 Windstream
+ Mozilla/5.0 (Linux; Android 5.1.1; KFSUWI) AppleWebKit/537.36 (KHTML, like Gecko) Silk/108.16.2 like Chrome/108.0.5359.220 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+41.236.237.45 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.236.237.45 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.236.107.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+71.29.42.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.43.179 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.189.171.143 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+208.184.162.162 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Zayo Bandwidth
+ America/Chicago
+98.19.241.100 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+98.19.241.100 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.29.11 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.83.176 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.83.176 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+41.236.107.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+67.224.18.227 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+71.7.68.242 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+41.236.107.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+41.236.107.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+75.90.34.103 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:387:f:6310::2 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+174.131.237.61 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+173.187.83.176 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.185.58.115 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.33.250 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.88.24.168 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+75.88.215.70 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+41.236.107.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+24.216.108.171 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Charter Communications LLC
+ America/New_York
+40.133.182.36 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.64.87 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+75.90.162.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 Agency/98.8.8096.79 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.133.136 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.133.136 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.178.183 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.192.188 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.192.188 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.192.188 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.192.188 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+75.88.28.124 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.88.28.124 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.88.28.124 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+41.237.3.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+2600:1002:b01c:a30:8537:d847:610b:4b78 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+40.136.226.169 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2601:2c0:8980:df70:ddc1:a6d9:e45d:e319 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/Chicago
+71.204.105.221 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+40.136.226.169 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+40.133.161.241 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+41.237.3.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+173.189.32.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.88.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1002:b01c:a30:8537:d847:610b:4b78 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+98.22.177.241 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+67.224.4.96 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+71.28.54.229 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/360.1.737798518 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.189.32.70 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:8804:a9b:5b00:fd62:75ca:4593:76c0 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Cox Communications Inc.
+ America/Chicago
+2600:8804:a9b:5b00:fd62:75ca:4593:76c0 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Cox Communications Inc.
+ America/Chicago
+72.16.17.241 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+71.7.66.252 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+173.185.54.186 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.224.4.96 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+75.117.108.208 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b00d:1355:dc23:3671:ff33:426a Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+98.22.50.227 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.18.208.86 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+40.142.134.103 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+173.185.70.233 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+40.136.245.55 Windstream
+ Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+167.248.39.154 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36 Edg/125.0.0.0 United States
+ Allo Communications LLC
+ America/Chicago
+2601:902:c080:9570:44a8:af04:5f34:38ae Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+173.186.39.127 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.20.150.232 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:387:c:6e10::9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+2600:1005:b08f:895b:b14e:a3f9:fd87:f551 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.31.181.15 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+50.222.192.149 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+98.20.213.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.207.66 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.15.93 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+98.22.111.166 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.22.111.166 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.66.47 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.224.4.96 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+72.25.46.218 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+24.41.63.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.134.164 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.235.99 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.2.44 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.181.15 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1002:b0c4:2309:3545:4c1:28da:8e0a Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+98.23.166.84 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.89.119.235 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.245.9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+207.89.34.170 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ OneCleveland
+ America/New_York
+40.131.134.14 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/Chicago
+67.224.4.96 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+75.89.57.97 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+107.119.41.101 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Indiana/Indianapolis
+2600:1006:a12e:4d36:3d47:1469:c3d:ac5e Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+173.191.71.19 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.2.44 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.220.109 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+40.138.172.11 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.7.98.5 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.224.3.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:1006:a12e:4d36:3d47:1469:c3d:ac5e Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+98.16.36.41 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.23.229.229 Windstream
+ Mozilla/5.0 (iPad; CPU OS 17_7_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+71.30.54.137 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+107.116.157.70 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+2601:883:c200:26b0:a9a6:8c3c:1a91:289a Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+2600:1006:a12e:4d36:3d47:1469:c3d:ac5e Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.28.120.85 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2607:fb91:2f22:92fb:d57a:cea9:e0d3:20c0 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ T-Mobile USA, Inc.
+ America/New_York
+71.31.72.233 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+40.142.183.19 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1700:e390:1150:e436:7b38:4459:2a48 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+2600:1700:e390:1150:e436:7b38:4459:2a48 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+2600:1006:a12e:4d36:3d47:1469:c3d:ac5e Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.31.72.233 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.82.77 Windstream
+ Mozilla/5.0 (Windows NT 6.2; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0 United States
+ Windstream Communications LLC
+ America/Chicago
+71.31.222.106 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1015:b0a3:69d7:0:53:85e1:d01 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Indiana/Indianapolis
+50.96.23.145 Windstream
+ Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b1ca:886e:cd72:82cd:f9f7:8fdc Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.28.251.127 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+40.134.94.133 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.19.48 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.191.77.175 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.116.178 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1002:a111:33b1:3cc0:69e:5d0b:3ffa Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+162.40.163.205 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:387:15:1513::c Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/136.2  Mobile/15E148 Safari/605.1.15 United States
+ AT&T Services, Inc.
+ America/New_York
+2600:387:15:1513::c Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/136.2  Mobile/15E148 Safari/605.1.15 United States
+ AT&T Services, Inc.
+ America/New_York
+2600:1016:b070:3093:4d49:5ea3:cdb1:bde1 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+67.140.116.182 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 Ddg/17.6 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.90.204 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.116.182 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15 Ddg/17.6 United States
+ Windstream Communications LLC
+ America/New_York
+173.191.77.175 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+151.213.205.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+38.191.13.158 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Huxley Communications Cooperative
+ America/Chicago
+2600:1006:a131:c9ea:f86:8df6:433a:ce89 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+173.189.197.176 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Denver
+173.184.105.157 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb91:8e90:d1d5:9580:94eb:8866:e472 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ T-Mobile USA, Inc.
+ America/Phoenix
+2601:541:200:d9f0:f5c9:a72d:5294:e960 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+75.90.239.44 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+139.55.48.246 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.176.183 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+2603:6011:7c01:8664:b0fa:8627:7bd4:cf18 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Charter Communications Inc
+ America/New_York
+174.131.71.183 Windstream
+ Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb91:8e90:d1d5:9580:94eb:8866:e472 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ T-Mobile USA, Inc.
+ America/Phoenix
+139.55.48.246 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.226.89 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:100a:a111:45b4:ed76:1100:2f55:8490 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Verizon Business
+ America/Chicago
+173.191.196.51 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.21.88.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.23.49.189 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+67.140.85.128 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+50.96.221.122 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Windstream Communications LLC
+ America/Chicago
+66.32.11.54 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.221.122 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 Ddg/18.3 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.134.164 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.134.164 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2601:2c3:4200:5e0:c8dd:dfd:9043:182f Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/Chicago
+75.117.133.74 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+71.28.66.53 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.240.7 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+209.253.171.26 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ PaeTec Communications
+ America/Chicago
+75.90.228.194 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+151.213.1.48 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+151.213.1.48 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+71.28.66.53 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.185.193.162 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.63.47 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/Chicago
+184.58.87.239 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Charter Communications
+ America/New_York
+2601:541:a80:e60:6819:5667:2c0b:7774 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+69.66.234.194 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.36.165 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1006:a131:8844:d155:ab5b:9cca:cd5a Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Verizon Business
+ America/New_York
+98.21.237.8 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2607:fb90:db8d:d61e:5436:b97f:c94f:2816 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ T-Mobile USA, Inc.
+ America/New_York
+98.21.237.8 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+66.32.11.113 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+71.214.221.214 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 United States
+ CenturyLink Communications, LLC
+ America/New_York
+173.188.192.254 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.173.2 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.11.170 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.17.3.38 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+173.187.146.11 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b308:4b68:40c0:38ff:fed4:9d1f Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Chicago
+71.31.222.106 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.11.170 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+71.31.222.106 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.11.170 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.188.172.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.88.155.144 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+198.177.53.146 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0 SeaMonkey/2.53.20 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+173.188.172.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+68.169.242.74 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ COMELEC SERVICES, INC
+ America/Chicago
+2600:1004:b2cc:ad9c:88bf:3009:9aa9:1bb5 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+173.188.182.135 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2605:59c8:5005:6a10:b82d:a618:d639:3c8b Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ SpaceX Starlink
+ America/Denver
+104.218.69.60 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Allo Communications LLC
+ America/Chicago
+75.91.248.43 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+174.131.71.183 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.188.172.247 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+71.28.60.230 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+68.190.33.186 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Charter Communications
+ America/New_York
+139.55.48.103 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+98.23.230.141 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:387:15:1912::8 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/New_York
+216.96.98.28 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+40.133.187.136 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+40.142.152.76 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.19.153 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+174.131.71.183 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+174.130.38.175 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+174.131.71.183 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+67.224.21.118 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+69.30.147.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+173.186.50.79 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:387:f:5519::3 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Denver
+69.30.147.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+72.25.59.91 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+24.213.102.24 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ BCI Mississippi Broadband, LLC
+ America/Chicago
+173.186.219.22 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Denver
+24.213.102.24 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ BCI Mississippi Broadband, LLC
+ America/Chicago
+72.16.67.27 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+216.147.73.189 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Tri-CoGo
+ America/New_York
+173.188.192.254 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.161.141 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.80.157 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Denver
+71.7.64.219 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+174.130.64.238 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+40.133.187.136 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+40.133.187.136 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.17.35.154 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+173.213.181.145 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:1004:b337:6347:7869:20e3:2139:62a9 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/Chicago
+71.28.66.53 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.66.53 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.19.244.181 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1006:b120:aed1:c8bc:f9c3:c6d3:ae49 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/New_York
+2600:6c60:5df0:12d0:450f:961:9644:f6a1 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Charter Communications LLC
+ America/New_York
+2607:fb90:dfa9:d522:d19d:43c9:6623:7339 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ T-Mobile USA, Inc.
+ America/New_York
+75.89.251.25 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.89.251.25 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+139.55.55.141 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+41.237.3.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+173.184.101.122 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+69.66.140.39 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.251.127 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+72.25.43.168 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+151.213.185.195 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+50.96.38.54 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.38.54 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.38.54 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2601:547:cb83:3ff0:a92a:ecca:74a8:60b0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+2601:547:cb83:3ff0:a92a:ecca:74a8:60b0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+2601:547:cb83:3ff0:a92a:ecca:74a8:60b0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+2601:547:cb83:3ff0:a92a:ecca:74a8:60b0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+40.142.184.100 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.18.227.139 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.18.227.139 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2607:fb90:bf82:4d62:1c04:f960:87e2:835d Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ T-Mobile USA, Inc.
+ America/Chicago
+75.91.49.145 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.5.30 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.128.42 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.90.239.44 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+2001:5b0:50c8:7c8:539:4106:8e51:ae25 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Hughes Network Systems, LLC
+ America/New_York
+199.59.112.172 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ North Georgia Network Cooperative, Inc.
+ America/New_York
+72.25.19.227 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.3 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+2601:ca:4002:2ec0:2ce6:d6d1:c9d0:536c Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+157.182.185.15 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ West Virginia University
+ America/New_York
+98.21.17.54 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.17.12.7 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+173.186.218.77 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Denver
+2601:547:cb82:3f60:795d:dcc5:6f95:edc1 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+98.17.12.7 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2607:fb90:bf21:c792:e942:54ef:1a97:684f Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ T-Mobile USA, Inc.
+ America/Chicago
+98.19.178.205 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+40.133.176.103 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.194.0 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.186.202.122 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.10 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+162.40.195.22 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.254.42 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.215.210.223 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ CenturyLink Communications, LLC
+ America/New_York
+158.51.162.17 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15 United States
+ Black Mesa Wireless, LLC.
+ America/Denver
+67.214.11.63 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.214.11.63 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.22.202.233 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+151.213.237.7 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.93.61 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.66.229.94 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.66.229.94 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.66.229.94 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.90.228.194 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.203.92 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.66.229.94 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+173.184.53.213 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+208.101.137.71 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.89.119.235 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.3.197.216 Windstream
+ Mozilla/5.0 (iPad; CPU OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/New_York
+2603:6011:3100:81ba:f826:cd4f:e360:c16 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Charter Communications Inc
+ America/New_York
+67.224.3.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+71.3.197.216 Windstream
+ Mozilla/5.0 (iPad; CPU OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/New_York
+67.224.42.119 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+67.224.42.119 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+75.91.199.236 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+71.7.94.52 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.16.208.169 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+71.31.181.111 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+76.72.206.27 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Thacker-Grigsby Communications
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.160.90 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.10 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.160.90 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15 Ddg/17.7 United States
+ Windstream Communications LLC
+ America/New_York
+75.117.83.161 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+167.248.39.154 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36 Edg/125.0.0.0 United States
+ Allo Communications LLC
+ America/Chicago
+50.96.102.27 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.3.197.216 Windstream
+ Mozilla/5.0 (iPad; CPU OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ CenturyLink
+ America/New_York
+40.132.208.86 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+98.20.31.17 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+67.140.200.4 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+24.224.111.91 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ TDS TELECOM
+ America/New_York
+98.23.166.84 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+2603:9000:dff0:b40:f550:da33:e067:6136 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Charter Communications, Inc
+ America/New_York
+96.81.201.6 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Comcast Cable Communications, LLC
+ America/Chicago
+174.131.233.132 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+2601:540:c080:1440:90b8:245c:6748:a690 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+2601:540:c080:1440:90b8:245c:6748:a690 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Comcast Cable Communications, LLC
+ America/New_York
+67.224.3.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+69.40.227.236 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.252.171 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.184.182.146 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+69.2.2.200 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Pinpoint Communications, Inc.
+ America/Chicago
+173.188.133.136 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.189.122.50 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.0.231 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1004:b179:3a7d:0:c:d857:e701 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Verizon Business
+ America/Chicago
+71.30.11.245 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications Inc
+ America/New_York
+71.31.154.140 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Denver
+71.30.11.245 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 15_8_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.6 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications Inc
+ America/New_York
+24.115.34.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ PenTeleData Inc.
+ America/New_York
+24.115.34.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ PenTeleData Inc.
+ America/New_York
+71.31.45.78 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+75.90.41.170 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.5.30 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+69.40.5.30 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.200.4 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.236.234 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1702:1da0:2a10:3d3c:b56b:b660:241d Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+2600:1702:1da0:2a10:3d3c:b56b:b660:241d Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+2600:1702:1da0:2a10:3d3c:b56b:b660:241d Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+173.186.32.34 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+75.88.152.26 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+139.55.18.230 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+98.22.105.45 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+139.55.18.230 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:1005:b006:672d:ed3b:3a99:637d:c0d4 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+71.31.156.154 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+71.31.156.154 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1005:b006:672d:ed3b:3a99:637d:c0d4 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/New_York
+41.237.3.212 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+71.28.129.97 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1702:1da0:2a10:c0d6:2c61:fe83:a2c6 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+67.224.3.239 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+64.24.134.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+64.24.134.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+64.24.134.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+69.30.146.200 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/Chicago
+2604:2e88:d809:0:3084:6884:2e5a:e1be Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Mediacom Communications Corp
+ America/Chicago
+174.131.236.148 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/Chicago
+2600:1702:1da0:2a10:c0d6:2c61:fe83:a2c6 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Services, Inc.
+ America/Chicago
+50.96.27.10 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+50.96.27.10 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.28.131.165 Windstream
+ Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+67.140.138.30 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+64.24.134.25 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+41.43.124.194 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+40.131.178.43 Windstream
+ Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15 United States
+ Windstream Communications LLC
+ America/Chicago
+173.187.64.219 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.64.219 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+2600:1015:b030:3af1:b0aa:1bd:68bc:7b35 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Verizon Business
+ America/Indiana/Indianapolis
+2600:387:b:5::9f Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ AT&T Mobility LLC
+ America/Chicago
+98.20.31.17 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/Chicago
+71.28.131.165 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 United States
+ Windstream Communications LLC
+ America/New_York
+71.30.81.69 Windstream
+ Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/134.0.6998.99 Mobile/15E148 Safari/604.1 United States
+ Windstream Communications LLC
+ America/New_York
+41.236.112.168 Windstream
+ Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 Egypt
+ TE Data
+ Africa/Cairo
+98.21.71.149 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+98.21.71.149 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+69.66.129.34 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 United States
+ Windstream Communications LLC
+ America/New_York
+173.187.64.219 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.242.226 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.242.226 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+75.91.242.226 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0 United States
+ Windstream Communications LLC
+ America/New_York
+185.238.231.224 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 United States
+ Internet Utilities Europe and Asia Limited
+ America/Denver
+149.154.161.213 Windstream
+ TelegramBot (like TwitterBot) United Kingdom
+ Telegram Messenger San Francisco Network
+ Europe/London
+197.45.78.208 Windstream
+ Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0 Egypt
+ TE Data
+ Africa/Cairo

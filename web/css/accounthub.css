@@ -1,0 +1,51 @@
+.acct_mgmt_menu .menu_item_text, .Welcome-to-Your-Acco, .basic-text, body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+
+#form-content a, #bodyContent a {
+    color: #ef6724;
+}
+
+.main-body .form-group .tooltip .tooltip-inner {
+    background-color: #ef6724;
+}
+
+.main-body .form-center .gray-button, .main-body .form-right .gray-button {
+    border: 1px solid #ef6724;
+}
+
+.main-body .form-right .submit-button, .main-body .form-center .submit-button, .acct_mgmt_logout button {
+    background-color: #ef6724;
+}
+
+.content.acct_mgmt .header {
+    border-top: 10px solid #ef6724;
+}
+
+.user-management .navigation-tab a {
+    color: #ef6724 !important;
+}
+
+.acct_mgmt_logout button {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.tooltip.in {
+    opacity: 1;
+}
+
+sup {
+    font-size: 12px;
+}
+
+.navigation-tab.selected {
+	border-bottom: 2px solid #ef6724;
+}
+
+.progress  {
+    background-color: #ef6724;
+}
+
+.progress .indeterminate {
+    background-color: #dddddd;
+}
